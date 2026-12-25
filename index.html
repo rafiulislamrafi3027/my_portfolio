@@ -4,32 +4,34 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Rafiul Islam Rafi | Full-stack developer and AI/ML researcher</title>
-<meta name="description" content="Rafiul Islam Rafi is a full-stack developer (JavaScript, Node.js, Express.js, MongoDB) and final-year CSE student in Dhaka who researches deep learning for medical images.">
+<meta name="description" content="Rafiul Islam Rafi is a full-stack developer (JavaScript, Node.js, Express.js, MongoDB) in Dhaka who also researches deep learning for medical images.">
+<meta name="theme-color" content="#061312">
 <meta property="og:title" content="Rafiul Islam Rafi">
 <meta property="og:description" content="Full-stack web developer and AI/ML researcher in Dhaka, Bangladesh.">
 <meta property="og:image" content="https://rafiulislamrafi3027.github.io/my_portfolio/profile.jpg">
-<link rel="preload" href="assets/bricolage.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=2">
+<link rel="preload" href="assets/serif.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
 <a class="skip" href="#projects">Skip to projects</a>
 <header class="top"><div class="wrap">
-  <a class="name" href="#top">Rafiul Islam Rafi</a>
-  <nav aria-label="Main"><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
+  <a class="name" href="#top">Rafi</a>
+  <nav aria-label="Main"><a href="#projects">Projects</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
 </div></header>
 
 <main id="top">
-<section class="hero"><div class="wrap">
-  <div class="intro">
-    <h1>I build full-stack web apps and train models that read medical images.</h1>
-    <p>I'm Rafiul Islam Rafi, a final-year Computer Science and Engineering student at IUBAT, Dhaka. I work with JavaScript, Node.js, Express.js and MongoDB, and I research deep learning for ear (otoscopic) images.</p>
+<section class="hero">
+  <canvas id="dots" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <h1>Rafiul Islam Rafi</h1>
+    <p>I build full-stack web apps and train deep learning models that read medical images.</p>
     <div class="btns">
       <a class="btn main" href="#projects">See my projects</a>
-      <a class="btn" href="Rafiul_Islam_Rafi_CV.pdf" target="_blank" rel="noopener">Download CV</a>
+      <a class="btn" href="Rafiul_Islam_Rafi_CV.pdf?v=3" target="_blank" rel="noopener">Download CV</a>
     </div>
+    <p class="status">Currently doing an internship and looking for a full-time developer job</p>
   </div>
-  <figure><img src="profile.jpg" width="289" height="360" alt="Rafiul Islam Rafi"><figcaption>Open to internships and junior developer roles</figcaption></figure>
-</div></section>
+</section>
 
 <!--
   HOW TO ADD A PROJECT VIDEO
@@ -41,87 +43,154 @@
   <h2>Projects</h2>
 
   <article class="project">
-    <div class="stage" data-video="assets/campaignhub.mp4" data-title="CampaignHub"><img src="assets/campaignhub.jpg" width="1400" height="666" alt="CampaignHub home page"></div>
+    <div class="media">
+      <div class="frame"><div class="bar"><i></i><i></i><i></i><span>campaignhub-fvx9.onrender.com</span></div>
+      <div class="stage" data-video="assets/campaignhub.mp4" data-title="CampaignHub"><img src="assets/campaignhub.jpg" width="1400" height="666" alt="CampaignHub home page"></div></div>
+      <p class="links"><a class="btn" href="https://campaignhub-fvx9.onrender.com" target="_blank" rel="noopener">Open live site</a><a class="btn" href="https://github.com/rafiulislamrafi3027/Campaign_management_system" target="_blank" rel="noopener">View code</a></p>
+    </div>
     <div class="info">
       <h3>CampaignHub</h3>
-      <p class="kind">Full-stack campaign management system for social welfare clubs</p>
+      <p class="lead">A web app where social welfare clubs plan campaigns, find volunteers, track spending and collect donations in one place, instead of chasing updates over Messenger.</p>
+      <h4>How it works</h4>
+      <ol>
+        <li>A manager creates a campaign and sends it to the admin, who approves it or returns it with a reason.</li>
+        <li>Volunteers apply. The manager assigns tasks, and the system ranks volunteers by skill, availability and past work.</li>
+        <li>Volunteers upload proof of their work, and the manager reviews and rates it.</li>
+        <li>The manager sends a completion report. Once the admin verifies it, each volunteer gets a PDF certificate.</li>
+      </ol>
+      <h4>What I did</h4>
       <ul>
-        <li>Separate dashboards for admins, campaign managers and volunteers</li>
-        <li>Campaigns move from draft to admin approval, active and completed</li>
-        <li>Task proof, budget tracking, PDF certificates and an audit log</li>
-        <li>SSLCommerz payments and AI features with Google Gemini</li>
+        <li>Built both the frontend and the backend, with separate dashboards for admins, managers and volunteers</li>
+        <li>Added AI by using the Gemini API: it suggests tasks, reads expense receipts and recommends campaigns to volunteers</li>
+        <li>Connected online payments for donations, plus budget tracking and an audit log</li>
       </ul>
-      <p class="tech">HTML, CSS, JavaScript, Node.js, Express.js, MongoDB, JWT</p>
-      <p class="links"><a href="https://campaignhub-fvx9.onrender.com" target="_blank" rel="noopener">Open live site</a><a href="https://github.com/rafiulislamrafi3027/Campaign_management_system" target="_blank" rel="noopener">View code</a></p>
+      <h4>Technology</h4>
+      <dl>
+        <div><dt>HTML, CSS, JavaScript</dt><dd>All pages and dashboards</dd></div>
+        <div><dt>Node.js, Express.js</dt><dd>Server and REST API</dd></div>
+        <div><dt>MongoDB</dt><dd>Stores users, campaigns, tasks and expenses</dd></div>
+        <div><dt>JWT, bcrypt</dt><dd>Secure login and hashed passwords</dd></div>
+        <div><dt>SSLCommerz</dt><dd>Payment checkout</dd></div>
+      </dl>
     </div>
   </article>
 
   <article class="project">
-    <div class="stage" data-video="assets/otoscopic.mp4" data-title="Otoscopic image analysis"><img src="assets/otoscopic.jpg" width="1400" height="666" loading="lazy" alt="Otoscopic image classifier showing an ear image and its Grad-CAM heatmaps"></div>
+    <div class="media">
+      <div class="frame"><div class="bar"><i></i><i></i><i></i><span>Otoscopic image classifier</span></div>
+      <div class="stage" data-video="assets/otoscopic.mp4" data-title="Otoscopic image analysis"><img src="assets/otoscopic.jpg" width="1400" height="666" loading="lazy" alt="Otoscopic image classifier showing an ear image and its Grad-CAM heatmaps"></div></div>
+      <p class="note">Research demo only. It is not a medical device and must not be used for diagnosis.</p>
+    </div>
     <div class="info">
       <h3>Otoscopic image analysis</h3>
-      <p class="kind">Deep learning research on ear images, in progress</p>
+      <p class="lead">Ongoing research on whether deep learning can recognise ear conditions from otoscope photos, the pictures a doctor takes of the inside of the ear.</p>
+      <h4>How it works</h4>
+      <ol>
+        <li>You give the app an ear image.</li>
+        <li>The image is cleaned up and resized for the model.</li>
+        <li>The model sorts it into one of four classes: chronic otitis media, earwax plug, myringosclerosis or normal. It also shows how likely each one is.</li>
+        <li>Heatmaps show which part of the ear the model looked at.</li>
+      </ol>
+      <h4>What I did</h4>
       <ul>
-        <li>Training deep learning models to classify otoscopic images</li>
-        <li>Real-time testing: give the model an ear image and it returns a prediction with class probabilities</li>
-        <li>Grad-CAM heatmaps show which part of the image the model looked at</li>
-        <li>Research demo only, not for diagnosis</li>
+        <li>Trained and evaluated the deep learning models on Kaggle</li>
+        <li>Built a demo app and tested the model on images in real time</li>
+        <li>Added Grad-CAM so each prediction can be checked by eye</li>
       </ul>
-      <p class="tech">Python, deep learning, computer vision, Kaggle</p>
+      <h4>Technology</h4>
+      <dl>
+        <div><dt>Python</dt><dd>Training and testing code</dd></div>
+        <div><dt>Deep learning</dt><dd>Hybrid CNN and Transformer image models</dd></div>
+        <div><dt>Grad-CAM</dt><dd>Heatmaps that explain a prediction</dd></div>
+        <div><dt>Gradio</dt><dd>The demo app in the video</dd></div>
+      </dl>
     </div>
   </article>
 
   <article class="project">
-    <div class="stage" data-title="License plate recognition"><img src="assets/plate.svg" width="960" height="600" loading="lazy" alt="Illustration of a car with its license plate detected"></div>
+    <div class="media">
+      <div class="frame"><div class="bar"><i></i><i></i><i></i><span>Sample image</span></div>
+      <div class="stage"><img class="low" src="assets/plate.jpg" width="1400" height="788" loading="lazy" alt="Sample photo of a car with a box drawn around its Bangla number plate"></div></div>
+    </div>
     <div class="info">
       <h3>License plate recognition</h3>
-      <p class="kind">Undergraduate thesis in computer vision</p>
+      <p class="lead">My undergraduate thesis: a system that finds the number plate in a photo of a vehicle and reads the number on it.</p>
+      <h4>How it works</h4>
+      <ol>
+        <li>A vehicle photo goes in.</li>
+        <li>The first model finds the plate and draws a box around it.</li>
+        <li>The second model reads the characters inside that box.</li>
+      </ol>
+      <h4>What I did</h4>
       <ul>
-        <li>YOLO11s finds the plate, then a CRNN + CTC model reads the number</li>
-        <li>Two datasets, from Kaggle and Roboflow, combined and preprocessed</li>
+        <li>Combined and prepared two datasets, from Kaggle and Roboflow</li>
+        <li>Trained and evaluated both models</li>
+        <li>Wrote the full thesis report on the method and findings</li>
       </ul>
-      <p class="tech">Python, YOLO11s, CRNN + CTC, Kaggle, Roboflow</p>
+      <h4>Technology</h4>
+      <dl>
+        <div><dt>Python, Kaggle</dt><dd>Training code and environment</dd></div>
+        <div><dt>YOLO11s</dt><dd>Finds the plate</dd></div>
+        <div><dt>CRNN + CTC</dt><dd>Reads the plate number</dd></div>
+      </dl>
     </div>
   </article>
 
   <article class="project">
-    <div class="stage" data-video="assets/figma.mp4" data-title="Figma to website"><img src="assets/figma.jpg" width="960" height="600" loading="lazy" alt="Portfolio page built from a Figma design"></div>
+    <div class="media">
+      <div class="frame"><div class="bar"><i></i><i></i><i></i><span>Practice project</span></div>
+      <div class="stage" data-video="assets/figma.mp4" data-title="Figma to website"><img src="assets/figma.jpg" width="1120" height="700" loading="lazy" alt="Portfolio page built from a Figma design"></div></div>
+      <p class="links"><a class="btn" href="https://github.com/rafiulislamrafi3027/b14-web-dev-portfolio" target="_blank" rel="noopener">View code</a></p>
+    </div>
     <div class="info">
       <h3>Figma to website</h3>
-      <p class="kind">Practice build of a portfolio page from a Figma design</p>
-      <ul><li>Layout, type, colors and spacing matched to the design file</li></ul>
-      <p class="tech">HTML, CSS</p>
-      <p class="links"><a href="https://github.com/rafiulislamrafi3027/b14-web-dev-portfolio" target="_blank" rel="noopener">View code</a></p>
+      <p class="lead">A practice build that turns a finished Figma design into a real web page.</p>
+      <h4>What I did</h4>
+      <ul>
+        <li>Matched the layout, fonts, colors and spacing to the design</li>
+        <li>Built every section by hand, from the header to the gallery of work</li>
+      </ul>
+      <h4>Technology</h4>
+      <dl><div><dt>HTML</dt><dd>Page structure</dd></div><div><dt>CSS</dt><dd>Layout and styling</dd></div></dl>
     </div>
   </article>
+</div></section>
+
+<section id="about"><div class="wrap about">
+  <img src="profile.jpg" width="289" height="360" loading="lazy" alt="Rafiul Islam Rafi">
+  <div>
+    <h2>About me</h2>
+    <p>I'm a final-year Computer Science and Engineering student at IUBAT, Dhaka. On the web side I work with HTML, CSS, Tailwind CSS, JavaScript, Node.js, Express.js and MongoDB. On the research side I use machine learning and deep learning, mostly on images.</p>
+    <p>I'm currently doing an internship and looking for a full-time developer job.</p>
+  </div>
 </div></section>
 
 <section id="skills"><div class="wrap split">
   <h2>Skills</h2>
   <dl>
     <div><dt>Frontend</dt><dd>HTML5, CSS3, Tailwind CSS, JavaScript (ES6+), responsive design, Figma to website</dd></div>
-    <div><dt>Backend</dt><dd>Node.js, Express.js, REST APIs, MongoDB, Mongoose, JWT, bcrypt</dd></div>
-    <div><dt>AI and machine learning</dt><dd>Python, machine learning, deep learning, computer vision, YOLO11, OCR (CRNN + CTC), medical image analysis</dd></div>
-    <div><dt>Tools</dt><dd>Git, GitHub, VS Code, Kaggle, Roboflow</dd></div>
+    <div><dt>Backend</dt><dd>Node.js, Express.js, REST APIs, MongoDB, Mongoose, JWT, bcrypt, payment and AI API integration</dd></div>
+    <div><dt>AI and machine learning</dt><dd>Python, machine learning, deep learning, computer vision, YOLO11, OCR (CRNN + CTC), Grad-CAM, medical image analysis</dd></div>
+    <div><dt>Tools</dt><dd>Git, GitHub, VS Code, Kaggle, Roboflow, Gradio</dd></div>
   </dl>
 </div></section>
 
 <section id="education"><div class="wrap split">
   <h2>Education</h2>
   <dl>
-    <div><dt>B.Sc. in Computer Science and Engineering</dt><dd>International University of Business Agriculture and Technology (IUBAT), Dhaka<b>CGPA 3.48, final year</b></dd></div>
-    <div><dt>Higher Secondary Certificate</dt><dd>Rajab Ali Memorial Science College, Sirajganj<b>GPA 5.00, 2021</b></dd></div>
-    <div><dt>Secondary School Certificate</dt><dd>Victoria High School, Sirajganj<b>GPA 4.67, 2019</b></dd></div>
+    <div><dt>B.Sc. in Computer Science and Engineering</dt><dd>International University of Business Agriculture and Technology (IUBAT), Dhaka. Final year.</dd></div>
+    <div><dt>Higher Secondary Certificate</dt><dd>Rajab Ali Memorial Science College, Sirajganj. 2021.</dd></div>
+    <div><dt>Secondary School Certificate</dt><dd>Victoria High School, Sirajganj. 2019.</dd></div>
   </dl>
 </div></section>
 
 <section id="contact"><div class="wrap">
-  <h2>Have an internship or junior role open? Email me.</h2>
+  <h2>Hiring a developer? Email me.</h2>
   <p class="mail"><a href="mailto:rafiulislamrafi7651@gmail.com">rafiulislamrafi7651@gmail.com</a></p>
   <div class="btns"><button class="btn" id="copy" type="button">Copy email</button><a class="btn" href="https://github.com/rafiulislamrafi3027" target="_blank" rel="noopener">GitHub profile</a></div>
   <p class="foot">© <span id="yr">2026</span> Rafiul Islam Rafi. Uttara, Dhaka, Bangladesh.</p>
 </div></section>
 </main>
-<script src="script.js?v=2"></script>
+<script src="script.js?v=3"></script>
 </body>
 </html>
