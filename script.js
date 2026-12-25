@@ -43,7 +43,7 @@ copy.addEventListener('click', async () => {
 
 // Hero dots: they form a code symbol, then a neural network, and move away from the mouse.
 (() => {
-  const cv = document.getElementById('dots'), c = cv.getContext('2d');
+  const name = document.querySelector('.hero h1'), cv = document.getElementById('dots'), c = cv.getContext('2d');
   const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
   let W, H, dots = [], shapes = [], cur = 0, mouse = { x: -999, y: -999 }, on = true, raf = 0;
   const sample = draw => {
@@ -64,8 +64,8 @@ copy.addEventListener('click', async () => {
     for (const [i, ys] of L) for (const y of ys) { x.beginPath(); x.arc(i, y, 17, 0, 7); x.fill(); }
   };
   const target = (d, k) => {
-    const size = Math.min(W * .42, H * .33), p = shapes[cur], q = p[(k * 7919) % p.length];
-    d.tx = W / 2 + q[0] * size; d.ty = Math.min(H * .27, 205) + q[1] * size;
+    const top = name.offsetTop, size = Math.min(W * .42, top * .8), p = shapes[cur], q = p[(k * 7919) % p.length];
+    d.tx = W / 2 + q[0] * size; d.ty = top * .52 + q[1] * size;
   };
   const size = () => {
     const r = Math.min(devicePixelRatio || 1, 2); W = cv.clientWidth; H = cv.clientHeight;
@@ -88,7 +88,7 @@ copy.addEventListener('click', async () => {
     paint(); raf = on ? requestAnimationFrame(step) : 0;
   };
   shapes = [sample(code), sample(net)];
-  size(); addEventListener('resize', size);
+  size(); addEventListener('resize', size); document.fonts?.ready.then(size);
   if (still) return;
   cv.parentElement.addEventListener('pointermove', e => { const r = cv.getBoundingClientRect(); mouse = { x: e.clientX - r.left, y: e.clientY - r.top }; });
   cv.parentElement.addEventListener('pointerleave', () => { mouse = { x: -999, y: -999 }; });
