@@ -10,7 +10,7 @@
 <meta property="og:description" content="Full-stack web developer and AI/ML researcher in Dhaka, Bangladesh.">
 <meta property="og:image" content="https://rafiulislamrafi3027.github.io/my_portfolio/profile.jpg">
 <link rel="preload" href="assets/serif.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=4">
+<link rel="stylesheet" href="style.css?v=5">
 </head>
 <body>
 <a class="skip" href="#projects">Skip to projects</a>
@@ -27,7 +27,7 @@
     <p>I build full-stack web apps and train deep learning models that read medical images.</p>
     <div class="btns">
       <a class="btn main" href="#projects">See my projects</a>
-      <a class="btn" href="Rafiul_Islam_Rafi_CV.pdf?v=4" target="_blank" rel="noopener">Download CV</a>
+      <a class="btn" href="Rafiul_Islam_Rafi_CV.pdf?v=5" target="_blank" rel="noopener">Download CV</a>
     </div>
     <p class="status">Currently doing an internship and looking for a full-time developer job</p>
   </div>
@@ -77,6 +77,40 @@
 
   <article class="project">
     <div class="media">
+      <div class="frame"><div class="bar"><i></i><i></i><i></i><span>EarCare AI</span></div>
+      <div class="stage" data-video="assets/earcare.mp4" data-title="EarCare AI"><img src="assets/earcare.jpg" width="1400" height="666" loading="lazy" alt="EarCare AI home page"></div></div>
+      <p class="links"><a class="btn" href="https://github.com/rafiulislamrafi3027/ear-disease-detection-apply-hybride-model-" target="_blank" rel="noopener">View code</a></p>
+      <p class="note">The repository has the full website code. The trained model is not included, and there is no live link yet because keeping the model online needs paid hosting. The video shows the complete system running on my computer.</p>
+    </div>
+    <div class="info">
+      <h3>EarCare AI</h3>
+      <p class="lead">A website for doctors that checks ear images with AI. The doctor uploads a photo from an otoscope, gets a result in seconds and keeps a record of every examination.</p>
+      <h4>How it works</h4>
+      <ol>
+        <li>The admin creates an account for each doctor. There is no public sign-up.</li>
+        <li>The doctor logs in, enters the patient's details and adds an ear image from a file or a live camera.</li>
+        <li>The model suggests one of four results: chronic otitis media, earwax plug, myringosclerosis or normal. It shows how likely each one is.</li>
+        <li>Heatmaps show where the model looked. The examination is saved, and the doctor can search for it later or print it. The final decision stays with the doctor.</li>
+      </ol>
+      <h4>What I did</h4>
+      <ul>
+        <li>Built the frontend and the backend, and connected them to my own deep learning model</li>
+        <li>Made separate access for doctors and the admin, so doctors see only their own examinations</li>
+        <li>Protected logins with hashed passwords, secure cookies and a limit on repeated attempts</li>
+      </ul>
+      <h4>Technology</h4>
+      <dl>
+        <div><dt>HTML, CSS, JavaScript</dt><dd>Home page and doctor portal</dd></div>
+        <div><dt>Node.js, Express.js</dt><dd>Server, and the link to the model</dd></div>
+        <div><dt>MongoDB</dt><dd>Stores accounts, examinations and images</dd></div>
+        <div><dt>JWT, bcrypt</dt><dd>Secure login and hashed passwords</dd></div>
+        <div><dt>Hybrid AI model</dt><dd>CNN and Transformer working together</dd></div>
+      </dl>
+    </div>
+  </article>
+
+  <article class="project">
+    <div class="media">
       <div class="frame"><div class="bar"><i></i><i></i><i></i><span>Otoscopic image classifier</span></div>
       <div class="stage" data-video="assets/otoscopic.mp4" data-title="Otoscopic image analysis"><img src="assets/otoscopic.jpg" width="1400" height="666" loading="lazy" alt="Otoscopic image classifier showing an ear image and its Grad-CAM heatmaps"></div></div>
       <p class="note">Research demo only. It is not a medical device and must not be used for diagnosis.</p>
@@ -96,6 +130,7 @@
         <li>Trained and evaluated the deep learning models on Kaggle</li>
         <li>Built a demo app and tested the model on images in real time</li>
         <li>Added Grad-CAM so each prediction can be checked by eye</li>
+        <li>Used the model in EarCare AI, the doctor website above</li>
       </ul>
       <h4>Technology</h4>
       <dl>
@@ -191,6 +226,6 @@
   <p class="foot">© <span id="yr">2026</span> Rafiul Islam Rafi. Uttara, Dhaka, Bangladesh.</p>
 </div></section>
 </main>
-<script src="script.js?v=4"></script>
+<script src="script.js?v=5"></script>
 </body>
 </html>
