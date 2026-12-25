@@ -3,84 +3,125 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Rafiul Islam Rafi</title>
-<meta name="description" content="Rafiul Islam Rafi – Full-stack web developer (HTML, CSS, JavaScript, Node.js, Express.js, MongoDB) building deep learning models for computer vision.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<title>Rafiul Islam Rafi | Full-stack developer and AI/ML researcher</title>
+<meta name="description" content="Rafiul Islam Rafi is a full-stack developer (JavaScript, Node.js, Express.js, MongoDB) and final-year CSE student in Dhaka who researches deep learning for medical images.">
+<meta property="og:title" content="Rafiul Islam Rafi">
+<meta property="og:description" content="Full-stack web developer and AI/ML researcher in Dhaka, Bangladesh.">
+<meta property="og:image" content="https://rafiulislamrafi3027.github.io/my_portfolio/profile.jpg">
+<link rel="preload" href="assets/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
-<div class="wrap">
-<header class="top">
-  <div class="bar card">
-    <div class="t"><div class="eyebrow">Portfolio</div><b>Rafiul Islam Rafi</b></div>
-    <nav aria-label="Main"><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
-    <div class="av" aria-hidden="true">RI</div>
-  </div>
-</header>
+<a class="skip" href="#projects">Skip to projects</a>
+<header class="top"><div class="wrap">
+  <a class="name" href="#top">Rafiul Islam Rafi</a>
+  <nav aria-label="Main"><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
+</div></header>
 
 <main id="top">
-<div class="hero">
-  <div class="intro card rv">
-    <span class="chip on"><i></i>Open to internship and junior roles</span>
-    <h1>Hi, I'm <span>Rafiul Islam Rafi</span></h1>
-    <div class="role"><span id="typed"></span><i class="caret"></i></div>
-    <p>I build responsive frontends with HTML, CSS and JavaScript, and secure REST APIs with Node.js, Express.js and MongoDB. I also train deep learning models for computer vision and medical images.</p>
+<section class="hero"><div class="wrap">
+  <div class="intro">
+    <h1>I build full-stack web apps and train models that read medical images.</h1>
+    <p>I'm Rafiul Islam Rafi, a final-year Computer Science and Engineering student at IUBAT, Dhaka. I work with JavaScript, Node.js, Express.js and MongoDB, and I research deep learning for ear (otoscopic) images.</p>
     <div class="btns">
-      <a class="btn g" href="#projects">View my projects <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-      <a class="btn" href="Rafiul_Islam_Rafi_CV.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>Download CV</a>
+      <a class="btn main" href="#projects">See my projects</a>
+      <a class="btn" href="Rafiul_Islam_Rafi_CV.pdf" target="_blank" rel="noopener">Download CV</a>
     </div>
   </div>
-  <aside class="profile card rv">
-    <div class="ptop">
-      <div class="ph"><img src="profile.jpg" alt="Photo of Rafiul Islam Rafi"></div>
-      <div><b>Rafiul Islam Rafi</b><span>Full-Stack Developer</span></div>
+  <figure><img src="profile.jpg" width="289" height="360" alt="Rafiul Islam Rafi"><figcaption>Open to internships and junior developer roles</figcaption></figure>
+</div></section>
+
+<!--
+  HOW TO ADD A PROJECT VIDEO
+  1. Put the file in the assets folder, for example assets/license-plate.mp4
+  2. On that project's <div class="stage">, add: data-video="assets/license-plate.mp4"
+  The video plays when someone hovers over the picture (or taps it on a phone).
+-->
+<section id="projects"><div class="wrap">
+  <h2>Projects</h2>
+
+  <article class="project">
+    <div class="stage" data-video="assets/campaignhub.mp4" data-title="CampaignHub"><img src="assets/campaignhub.jpg" width="1400" height="666" alt="CampaignHub home page"></div>
+    <div class="info">
+      <h3>CampaignHub</h3>
+      <p class="kind">Full-stack campaign management system for social welfare clubs</p>
+      <ul>
+        <li>Separate dashboards for admins, campaign managers and volunteers</li>
+        <li>Campaigns move from draft to admin approval, active and completed</li>
+        <li>Task proof, budget tracking, PDF certificates and an audit log</li>
+        <li>SSLCommerz payments and AI features with Google Gemini</li>
+      </ul>
+      <p class="tech">HTML, CSS, JavaScript, Node.js, Express.js, MongoDB, JWT</p>
+      <p class="links"><a href="https://campaignhub-fvx9.onrender.com" target="_blank" rel="noopener">Open live site</a><a href="https://github.com/rafiulislamrafi3027/Campaign_management_system" target="_blank" rel="noopener">View code</a></p>
     </div>
-    <div class="rows">
-      <div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Uttara, Dhaka, Bangladesh</div>
-      <div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><a href="mailto:rafiulislamrafi7651@gmail.com">rafiulislamrafi7651@gmail.com</a></div>
-      <div class="row"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.4-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.4 1.1 2.9.8.1-.7.4-1.1.6-1.3-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.6 9.6 0 0 1 5 0c1.9-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.4 4.7-4.6 5 .4.3.7.9.7 1.9V21c0 .3.2.6.7.5A10 10 0 0 0 12 2z"/></svg><a href="https://github.com/rafiulislamrafi3027" target="_blank" rel="noopener">github.com/rafiulislamrafi3027</a></div>
-      <div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/></svg>Now: deep learning for otoscopic images</div>
+  </article>
+
+  <article class="project">
+    <div class="stage" data-video="assets/otoscopic.mp4" data-title="Otoscopic image analysis"><img src="assets/otoscopic.jpg" width="1400" height="666" loading="lazy" alt="Otoscopic image classifier showing an ear image and its Grad-CAM heatmaps"></div>
+    <div class="info">
+      <h3>Otoscopic image analysis</h3>
+      <p class="kind">Deep learning research on ear images, in progress</p>
+      <ul>
+        <li>Training deep learning models to classify otoscopic images</li>
+        <li>Real-time testing: give the model an ear image and it returns a prediction with class probabilities</li>
+        <li>Grad-CAM heatmaps show which part of the image the model looked at</li>
+        <li>Research demo only, not for diagnosis</li>
+      </ul>
+      <p class="tech">Python, deep learning, computer vision, Kaggle</p>
     </div>
-    <div class="stats"><div><strong>4</strong><span>Projects</span></div><div><strong>3.48</strong><span>CGPA</span></div><div><strong>25+</strong><span>Technologies</span></div></div>
-  </aside>
-</div>
+  </article>
 
-<section id="projects"><div class="panel card">
-  <div class="ph2 rv"><div><h2>My projects</h2><p>From a computer vision thesis to a full-stack web app.</p></div></div>
-  <div class="tabs rv" role="tablist" id="tabs"></div>
-  <div class="grid" id="grid"></div>
+  <article class="project">
+    <div class="stage" data-title="License plate recognition"><img src="assets/plate.svg" width="960" height="600" loading="lazy" alt="Illustration of a car with its license plate detected"></div>
+    <div class="info">
+      <h3>License plate recognition</h3>
+      <p class="kind">Undergraduate thesis in computer vision</p>
+      <ul>
+        <li>YOLO11s finds the plate, then a CRNN + CTC model reads the number</li>
+        <li>Two datasets, from Kaggle and Roboflow, combined and preprocessed</li>
+      </ul>
+      <p class="tech">Python, YOLO11s, CRNN + CTC, Kaggle, Roboflow</p>
+    </div>
+  </article>
+
+  <article class="project">
+    <div class="stage" data-video="assets/figma.mp4" data-title="Figma to website"><img src="assets/figma.jpg" width="960" height="600" loading="lazy" alt="Portfolio page built from a Figma design"></div>
+    <div class="info">
+      <h3>Figma to website</h3>
+      <p class="kind">Practice build of a portfolio page from a Figma design</p>
+      <ul><li>Layout, type, colors and spacing matched to the design file</li></ul>
+      <p class="tech">HTML, CSS</p>
+      <p class="links"><a href="https://github.com/rafiulislamrafi3027/b14-web-dev-portfolio" target="_blank" rel="noopener">View code</a></p>
+    </div>
+  </article>
 </div></section>
 
-<section id="skills"><div class="panel card">
-  <div class="ph2 rv"><div><h2>Skills</h2><p>Three areas I work across, from the browser to the server to the model.</p></div></div>
-  <div class="skills" id="skill-list"></div>
+<section id="skills"><div class="wrap split">
+  <h2>Skills</h2>
+  <dl>
+    <div><dt>Frontend</dt><dd>HTML5, CSS3, Tailwind CSS, JavaScript (ES6+), responsive design, Figma to website</dd></div>
+    <div><dt>Backend</dt><dd>Node.js, Express.js, REST APIs, MongoDB, Mongoose, JWT, bcrypt</dd></div>
+    <div><dt>AI and machine learning</dt><dd>Python, machine learning, deep learning, computer vision, YOLO11, OCR (CRNN + CTC), medical image analysis</dd></div>
+    <div><dt>Tools</dt><dd>Git, GitHub, VS Code, Kaggle, Roboflow</dd></div>
+  </dl>
 </div></section>
 
-<section id="education"><div class="panel card">
-  <div class="ph2 rv"><div><h2>Education</h2></div></div>
-  <div class="edu">
-    <div class="ed rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg></div><div><strong>B.Sc. in Computer Science and Engineering</strong><span>International University of Business Agriculture and Technology (IUBAT), Dhaka</span></div><em class="chip on">CGPA 3.48</em></div>
-    <div class="ed rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V6a2 2 0 0 1 2-2h12v15H6a2 2 0 0 0-2 2z"/><path d="M8 8h6"/></svg></div><div><strong>Higher Secondary Certificate (HSC)</strong><span>Rajab Ali Memorial Science College, Sirajganj · 2021</span></div><em class="chip vi">GPA 5.00</em></div>
-    <div class="ed rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V6a2 2 0 0 1 2-2h12v15H6a2 2 0 0 0-2 2z"/><path d="M8 8h6"/></svg></div><div><strong>Secondary School Certificate (SSC)</strong><span>Victoria High School, Sirajganj · 2019</span></div><em class="chip vi">GPA 4.67</em></div>
-  </div>
+<section id="education"><div class="wrap split">
+  <h2>Education</h2>
+  <dl>
+    <div><dt>B.Sc. in Computer Science and Engineering</dt><dd>International University of Business Agriculture and Technology (IUBAT), Dhaka<b>CGPA 3.48, final year</b></dd></div>
+    <div><dt>Higher Secondary Certificate</dt><dd>Rajab Ali Memorial Science College, Sirajganj<b>GPA 5.00, 2021</b></dd></div>
+    <div><dt>Secondary School Certificate</dt><dd>Victoria High School, Sirajganj<b>GPA 4.67, 2019</b></dd></div>
+  </dl>
 </div></section>
 
-<section id="contact"><div class="cta card rv">
-  <h2>Have a role for me? <span>Let's talk.</span></h2>
-  <p>I am looking for an internship or junior developer role. The fastest way to reach me is email.</p>
-  <div class="btns">
-    <a class="btn g" href="mailto:rafiulislamrafi7651@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Send an email</a>
-    <button class="btn" id="copy" type="button">Copy email</button>
-    <a class="btn" href="https://github.com/rafiulislamrafi3027" target="_blank" rel="noopener">GitHub ↗</a>
-  </div>
-  <div class="mailtext">rafiulislamrafi7651@gmail.com</div>
+<section id="contact"><div class="wrap">
+  <h2>Have an internship or junior role open? Email me.</h2>
+  <p class="mail"><a href="mailto:rafiulislamrafi7651@gmail.com">rafiulislamrafi7651@gmail.com</a></p>
+  <div class="btns"><button class="btn" id="copy" type="button">Copy email</button><a class="btn" href="https://github.com/rafiulislamrafi3027" target="_blank" rel="noopener">GitHub profile</a></div>
+  <p class="foot">© <span id="yr">2026</span> Rafiul Islam Rafi. Uttara, Dhaka, Bangladesh.</p>
 </div></section>
 </main>
-<footer><span>© <span id="yr"></span> Rafiul Islam Rafi</span><a href="#top">Back to top ↑</a></footer>
-</div>
-
-<script src="script.js"></script>
+<script src="script.js?v=2"></script>
 </body>
 </html>
